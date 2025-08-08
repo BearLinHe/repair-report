@@ -1,0 +1,87 @@
+// lang.js
+window.i18n = {
+    en: {
+        login_title: "Login",
+        username: "Username",
+        password: "Password",
+        btn_login: "Login",
+
+        repair_title: "Repair Case Submission",
+        date: "Date",
+        vin: "VIN",
+        license_plate: "License Plate",
+        issue: "Issue",
+        quote: "Quote",
+        parts: "Parts",
+        description: "Description",
+        upload_photos: "Upload Photos",
+        signature: "Responsible Person",
+        btn_submit: "Submit Record",
+        submit_success: "✅ Submitted successfully!",
+        submit_fail: "❌ Failed to submit:",
+
+        admin_title: "Repair Records Management",
+        filter_date: "Filter by Date",
+        filter_plate: "License Plate",
+        filter_part: "Part Name",
+        btn_filter: "Filter",
+        no_data: "No matching data",
+        load_fail: "Failed to load data"
+    },
+    zh: {
+        login_title: "登录",
+        username: "用户名",
+        password: "密码",
+        btn_login: "登录",
+
+        repair_title: "维修记录提交",
+        date: "日期",
+        vin: "VIN",
+        license_plate: "车号",
+        issue: "报修问题",
+        quote: "预计报价",
+        parts: "所需零件",
+        description: "维修描述",
+        upload_photos: "上传照片",
+        signature: "负责人",
+        btn_submit: "提交记录",
+        submit_success: "✅ 提交成功！",
+        submit_fail: "❌ 提交失败：",
+
+        admin_title: "维修记录管理",
+        filter_date: "按日期筛选",
+        filter_plate: "车号",
+        filter_part: "配件",
+        btn_filter: "筛选",
+        no_data: "无符合条件的数据",
+        load_fail: "加载数据失败"
+    },
+    es: {
+        login_title: "Iniciar sesión",
+        username: "Usuario",
+        password: "Contraseña",
+        btn_login: "Entrar",
+
+        repair_title: "Envío de registro de reparación",
+        date: "Fecha",
+        vin: "VIN",
+        license_plate: "Matrícula",
+        issue: "Problema",
+        quote: "Presupuesto",
+        parts: "Piezas",
+        description: "Descripción",
+        upload_photos: "Subir fotos",
+        signature: "Responsable",
+        btn_submit: "Enviar registro",
+        submit_success: "✅ ¡Enviado con éxito!",
+        submit_fail: "❌ Error al enviar:",
+
+        admin_title: "Gestión de registros de reparación",
+        filter_date: "Filtrar por fecha",
+        filter_plate: "Matrícula",
+        filter_part: "Nombre de pieza",
+        btn_filter: "Filtrar",
+        no_data: "No hay datos coincidentes",
+        load_fail: "Error al cargar datos"
+    }
+};

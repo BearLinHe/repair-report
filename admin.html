@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>维修记录管理</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div class="container my-5">
+        <select id="langSwitcher" class="form-select form-select-sm" style="width:auto;position:absolute;top:10px;right:10px;">
+            <option value="zh">中文</option>
+            <option value="en">English</option>
+            <option value="es">Español</option>
+        </select>
+        <h2 class="text-center text-primary mb-4" data-i18n="admin_title"></h2>
+        <form id="filterForm" class="bg-light p-4 rounded shadow-sm mb-4">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label for="filterDate" class="form-label" data-i18n="filter_date"></label>
+                    <input type="date" id="filterDate" class="form-control" />
+                </div>
+                <div class="col-md-3">
+                    <label for="filterPlate" class="form-label" data-i18n="filter_plate"></label>
+                    <input type="text" id="filterPlate" class="form-control" placeholder="车号" />
+                </div>
+                <div class="col-md-3">
+                    <label for="filterPart" class="form-label" data-i18n="filter_part"></label>
+                    <input type="text" id="filterPart" class="form-control" placeholder="零件名称" />
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100" data-i18n="btn_filter"></button>
+                </div>
+            </div>
+        </form>
+
+        <div class="accordion" id="recordsAccordion"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="./javascript/database.js"></script>
+    <script src="./javascript/admin.js"></script>
+    <script src="./javascript/lang.js"></script>
+    <script src="./javascript/i18.js"></script>
+</body>
+
+</html>
